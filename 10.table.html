@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Table Attributes Practice</title>
+
+  <style>
+    table {
+      border-collapse: separate;   /* allows spacing */
+      border-spacing: 10px;        /* cell spacing */
+      border: 2px solid black;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 10px;               /* cell padding */
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Student Marks Table</h2>
+
+  <table>
+    <tr>
+      <th colspan="3">Student Details</th>
+    </tr>
+
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Marks</th>
+    </tr>
+
+    <tr>
+      <td rowspan="2">Angel</td>
+      <td>Math</td>
+      <td>70</td>
+    </tr>
+
+    <tr>
+      <td>Science</td>
+      <td>85</td>
+    </tr>
+
+    <tr>
+      <td rowspan="2">jenifer</td>
+      <td>Math</td>
+      <td>88</td>
+    </tr>
+
+    <tr>
+      <td>Science</td>
+      <td>90</td>
+    </tr>
+  </table>
+
+</body>
+</html>
